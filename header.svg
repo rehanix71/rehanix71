@@ -14,5 +14,5 @@
   <rect x="150" y="1" width="600" height="3" fill="url(#line)"/>
   <text x="450" y="105" text-anchor="middle" font-family="'Times New Roman', Times, serif" font-size="52" font-weight="bold" fill="#f0f6fc">Hi, I'm Muhammad Rehan</text>
   <text x="450" y="152" text-anchor="middle" font-family="'Times New Roman', Times, serif" font-size="28" fill="#3fb950">Machine Learning &amp; Full-Stack AI Apps</text>
-  <text x="450" y="198" text-anchor="middle" font-family="'Times New Roman', Times, serif" font-size="20" fill="#8b949e">BSCS Student · 7th Semester</text>
+  <text x="450" y="198" text-anchor="middle" font-family="'Times New Roman', Times, serif" font-size="20" fill="#8b949e">Computer Science Student · ML Projects That Ship</text>
 </svg>
