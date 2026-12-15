@@ -138,6 +138,7 @@ Every project is tested and shipped, not left on my laptop.
 </p>
 
 <p align="center">
+  <a href="https://www.linkedin.com/in/muhammad-rehan7/"><img src="https://img.shields.io/badge/LinkedIn-Muhammad_Rehan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://github.com/rehanix71"><img src="https://img.shields.io/badge/GitHub-rehanix71-181717?style=for-the-badge&logo=github" alt="GitHub"/></a>
 </p>
 
