@@ -56,30 +56,15 @@ I'm a computer science student in my 7th semester. I like machine learning, and 
 
 ## Projects
 
-### LureLens: Phishing URL Checker
-Paste any link and get a clear answer: safe, suspicious or phishing, with the reasons. Works as a website, an API and a Chrome/Firefox extension.
-<br/>**Built with:** Python, FastAPI, scikit-learn, pytest
-<br/>[Live site](https://checklure.vercel.app) · [API docs](https://lurelens-api.onrender.com/docs) · [Code](https://github.com/rehanix71/phishguard)
+<p align="center">
+  <a href="https://github.com/rehanix71/phishguard"><img src="cards/lurelens.svg" width="49%" alt="LureLens"/></a>
+  <a href="https://github.com/rehanix71/gnn-molecule-solubility"><img src="cards/gnn.svg" width="49%" alt="GNN Molecule Solubility"/></a>
+  <a href="https://github.com/rehanix71/nexus-connect"><img src="cards/nexus.svg" width="49%" alt="Nexus"/></a>
+  <a href="https://github.com/rehanix71/apexride"><img src="cards/apexride.svg" width="49%" alt="ApexRide"/></a>
+  <a href="https://github.com/rehanix71/legends-auto-workstation"><img src="cards/legends.svg" width="49%" alt="Legends Auto Workstation"/></a>
+</p>
 
-### GNN Molecule Solubility
-A Graph Neural Network that predicts how well a molecule dissolves in water. It beats a Random Forest baseline (test RMSE 0.905 vs 1.644).
-<br/>**Built with:** PyTorch, PyTorch Geometric, RDKit
-<br/>[Code](https://github.com/rehanix71/gnn-molecule-solubility)
-
-### Nexus: Team Task Manager
-A team workspace with a Kanban board, live chat, an AI planning assistant and an analytics dashboard.
-<br/>**Built with:** React, TypeScript, Firebase, Groq
-<br/>[Live site](https://nexus-connect-nu.vercel.app) · [Code](https://github.com/rehanix71/nexus-connect)
-
-### ApexRide: Car Parts Store
-An online car parts store with login, filters and AI search in plain English ("cheap engine parts under $200").
-<br/>**Built with:** HTML, Tailwind CSS, JavaScript, Firebase, Groq
-<br/>[Live site](https://apexride-store.vercel.app) · [Code](https://github.com/rehanix71/apexride)
-
-### Legends Auto Workstation
-A C++ console app for a car workshop: customer orders, bills, owner login and sales reports.
-<br/>**Built with:** C++
-<br/>[Code](https://github.com/rehanix71/legends-auto-workstation)
+<p align="center"><sub>Click a card to open its code. Live sites are linked at the top.</sub></p>
 
 ## GitHub Stats
 

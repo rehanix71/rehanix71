@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="210" viewBox="0 0 440 210">
+<rect x="1" y="1" width="438" height="208" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+<clipPath id="c"><rect x="1" y="1" width="438" height="208" rx="14"/></clipPath><rect x="1" y="1" width="6" height="208" fill="#3fb950" clip-path="url(#c)"/>
+<text x="28" y="48" font-family="'Times New Roman', Times, serif" font-size="27" font-weight="bold" fill="#f0f6fc">LureLens</text>
+<text x="28" y="76" font-family="'Times New Roman', Times, serif" font-size="18" fill="#3fb950">Phishing URL Checker</text>
+<rect x="368" y="22" width="52" height="22" rx="11" fill="#2ea44f" fill-opacity="0.18" stroke="#2ea44f"/><circle cx="381" cy="33" r="4" fill="#3fb950"/><text x="390" y="38" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#3fb950">Live</text>
+<text x="28" y="110" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#c9d1d9">Paste a link and see if it is safe,</text>
+<text x="28" y="132" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#c9d1d9">suspicious or phishing, with reasons.</text>
+<rect x="28" y="164" width="68" height="26" rx="13" fill="#161b22" stroke="#30363d"/><text x="62" y="181" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#8b949e">Python</text>
+<rect x="103.6" y="164" width="75" height="26" rx="13" fill="#161b22" stroke="#30363d"/><text x="141" y="181" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#8b949e">FastAPI</text>
+<rect x="186.79999999999998" y="164" width="113" height="26" rx="13" fill="#161b22" stroke="#30363d"/><text x="243" y="181" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#8b949e">scikit-learn</text>
+</svg>
