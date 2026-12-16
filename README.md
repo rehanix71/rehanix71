@@ -7,6 +7,7 @@
 </p>
 
 <p align="center">
+  <a href="https://rehanix71.vercel.app"><img src="https://img.shields.io/badge/Portfolio-rehanix71.vercel.app-38BDF8?style=for-the-badge" alt="Portfolio"/></a>
   <a href="https://checklure.vercel.app"><img src="https://img.shields.io/badge/LureLens-Live-2ea44f?style=for-the-badge" alt="LureLens live"/></a>
   <a href="https://nexus-connect-nu.vercel.app"><img src="https://img.shields.io/badge/Nexus-Live-2ea44f?style=for-the-badge" alt="Nexus live"/></a>
   <a href="https://apexride-store.vercel.app"><img src="https://img.shields.io/badge/ApexRide-Live-2ea44f?style=for-the-badge" alt="ApexRide live"/></a>
