@@ -20,6 +20,7 @@ I'm a computer science student who builds machine learning projects from start t
 - **What I work on:** machine learning, graph neural networks, and web apps that use LLM APIs
 - **Best work so far:** LureLens, a phishing URL checker with a live website, a public API and a browser extension
 - **How I work:** I test my models honestly, explain their results, and deploy them
+- **Latest:** submitted ApexRide to the Open Agentic Web Challenge (Cognizant, Devpost), Dec 2026
 - **Open to:** internships and collaboration in ML and AI engineering
 
 ## 🤖 Machine Learning
@@ -54,7 +55,8 @@ APIs that serve models, store data and call LLMs safely from the server.
 </p>
 <p align="center">
   <img src="https://img.shields.io/badge/Groq_API-F55036?style=flat-square" alt="Groq API"/>
-  <img src="https://img.shields.io/badge/Llama_4-0467DF?style=flat-square&logo=meta&logoColor=white" alt="Llama 4"/>
+  <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini"/>
+  <img src="https://img.shields.io/badge/AI_Agents-412991?style=flat-square" alt="AI Agents"/>
 </p>
 
 ## 🧪 Testing and Deployment
@@ -100,7 +102,7 @@ Every project is tested and shipped, not left on my laptop.
 </td>
 <td width="50%" align="center">
 <a href="https://apexride-store.vercel.app"><img src="cards/apexride.svg" alt="ApexRide"/></a>
-<br/><sub>35+ products · AI search turns plain English into filters</sub>
+<br/><sub>AI agent (Open Agentic Web) · ~2,500 tokens per LLM call · 64 tests</sub>
 <br/><a href="https://apexride-store.vercel.app"><b>Live demo</b></a> · <a href="https://github.com/rehanix71/apexride"><b>Code</b></a>
 </td>
 </tr>
